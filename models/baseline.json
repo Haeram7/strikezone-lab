@@ -1,0 +1,37 @@
+{
+  "model": "logistic regression (statsmodels GLM, Binomial, logit link)",
+  "target": "is_strike",
+  "baseline": "2차 + stand 교호",
+  "train": "game_date < 2025-08-01",
+  "inputs": {
+    "x": "clip(plate_x, -2.0, 2.0)",
+    "z": "clip(plate_z_norm, -1.0, 2.0) - 0.5",
+    "plate_z_norm": "(plate_z - sz_bot_avg) / (sz_top_avg - sz_bot_avg), sz_*_avg = 타자·시즌별 평균 존 높이",
+    "stand_R": "1 if stand == 'R' else 0",
+    "year_2025": "1 if game_year == 2025 else 0"
+  },
+  "spec": {
+    "degree": 2
+  },
+  "features": "design_matrix() in notebooks/01_baseline.ipynb. spline 기저 x_sj, z_sj = 제한 3차 스플라인 (knots 사용), a*b = 두 항의 곱, stand_R:a = stand_R × a",
+  "formula": "p = 1 / (1 + exp(-(sum of coef[name] * feature[name])))",
+  "coef": {
+    "const": 5.718613697779762,
+    "x^1": -0.28957661842628385,
+    "z^1": -0.11624674505604163,
+    "x^2": -6.358707407054666,
+    "z^2": -14.747821700371837,
+    "stand_R": 0.07127543738881423,
+    "stand_R:x^1": 0.6971948628034846,
+    "stand_R:z^1": -0.12834207002750586,
+    "stand_R:x^2": 0.4890938179762351,
+    "stand_R:z^2": -0.7030891414846375,
+    "year_2025": -0.348050890354961
+  },
+  "test_metrics": {
+    "log loss (전체)": 0.17478446130474315,
+    "AUC (전체)": 0.978673983869634,
+    "log loss (경계 공)": 0.6070719226796998,
+    "AUC (경계 공)": 0.7429110473926174
+  }
+}
