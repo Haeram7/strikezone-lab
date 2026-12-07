@@ -1,121 +1,121 @@
-mlb_id,name,role,group,criterion,value_2023,workload_2023,workload_unit,batter_bb_pct_2023,borderline_2024,borderline_2025
-666397,"Julien, Edouard",batter,batter_low_chase,2023 Chase% (Baseball Savant),14.2,408,PA,15.7,125,91
-605141,"Betts, Mookie",batter,batter_low_chase,2023 Chase% (Baseball Savant),16.6,693,PA,13.9,220,263
-665742,"Soto, Juan",batter,batter_low_chase,2023 Chase% (Baseball Savant),16.7,708,PA,18.6,276,329
-663457,"Nootbaar, Lars",batter,batter_low_chase,2023 Chase% (Baseball Savant),17.2,503,PA,14.3,182,242
-672695,"Perdomo, Geraldo",batter,batter_low_chase,2023 Chase% (Baseball Savant),17.2,495,PA,12.9,171,309
-664774,"Wade Jr., LaMonte",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.0,519,PA,14.6,171,122
-669261,"Suwinski, Jack",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.2,534,PA,14.0,114,99
-608324,"Bregman, Alex",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.6,724,PA,12.7,220,199
-641487,"Crawford, J.P.",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.6,638,PA,14.7,211,277
-457705,"McCutchen, Andrew",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.7,473,PA,15.9,233,214
-643565,"Tauchman, Mike",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.8,401,PA,14.0,172,157
-656305,"Chapman, Matt",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.9,581,PA,10.7,246,227
-592450,"Judge, Aaron",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.4,458,PA,19.2,271,238
-663697,"India, Jonathan",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.6,529,PA,9.8,284,255
-650490,"Díaz, Yandy",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.7,600,PA,10.8,252,221
-673548,"Suzuki, Seiya",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.8,583,PA,10.1,263,270
-607043,"Nimmo, Brandon",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.9,682,PA,10.9,254,235
-673490,"Kim, Ha-Seong",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.5,626,PA,12.0,247,90
-672580,"Garcia, Maikel",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.5,515,PA,7.4,207,257
-502054,"Pham, Tommy",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.6,481,PA,9.8,175,189
-663993,"Lowe, Nathaniel",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.8,724,PA,12.8,203,224
-680757,"Kwan, Steven",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.2,718,PA,9.7,252,262
-543760,"Semien, Marcus",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.6,753,PA,9.6,198,170
-656941,"Schwarber, Kyle",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.6,720,PA,17.5,266,271
-663656,"Tucker, Kyle",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.6,674,PA,11.9,127,213
-663757,"Grisham, Trent",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.7,555,PA,13.5,113,270
-657077,"Verdugo, Alex",batter,batter_low_chase,2023 Chase% (Baseball Savant),22.2,602,PA,7.5,209,85
-660670,"Acuña Jr., Ronald",batter,batter_low_chase,2023 Chase% (Baseball Savant),22.7,735,PA,10.9,91,179
-669221,"Murphy, Sean",batter,batter_low_chase,2023 Chase% (Baseball Savant),22.9,438,PA,11.2,102,113
-664023,"Happ, Ian",batter,batter_low_chase,2023 Chase% (Baseball Savant),23.0,691,PA,14.3,258,270
-521692,"Perez, Salvador",batter,batter_high_chase,2023 Chase% (Baseball Savant),47.0,580,PA,3.3,111,102
-678662,"Tovar, Ezequiel",batter,batter_high_chase,2023 Chase% (Baseball Savant),42.1,615,PA,4.1,115,78
-592206,"Castellanos, Nick",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.9,671,PA,5.4,134,119
-643289,"Dubón, Mauricio",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.8,492,PA,3.9,84,87
-673357,"Robert Jr., Luis",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.5,595,PA,5.0,103,115
-665926,"Giménez, Andrés",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.1,616,PA,5.2,173,101
-647304,"Naylor, Josh",batter,batter_high_chase,2023 Chase% (Baseball Savant),39.6,495,PA,6.7,180,129
-663624,"Mountcastle, Ryan",batter,batter_high_chase,2023 Chase% (Baseball Savant),38.8,470,PA,7.9,111,99
-669394,"Burger, Jake",batter,batter_high_chase,2023 Chase% (Baseball Savant),38.5,540,PA,5.9,153,99
-671739,"Harris II, Michael",batter,batter_high_chase,2023 Chase% (Baseball Savant),38.1,539,PA,4.6,109,133
-677594,"Rodríguez, Julio",batter,batter_high_chase,2023 Chase% (Baseball Savant),37.5,714,PA,6.6,135,164
-666182,"Bichette, Bo",batter,batter_high_chase,2023 Chase% (Baseball Savant),36.7,601,PA,4.5,85,173
-665161,"Peña, Jeremy",batter,batter_high_chase,2023 Chase% (Baseball Savant),36.0,634,PA,6.8,156,143
-666139,"Lowe, Josh",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.7,501,PA,6.2,128,143
-607208,"Turner, Trea",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.2,691,PA,6.5,135,194
-606192,"Hernández, Teoscar",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.2,678,PA,5.6,180,161
-645277,"Albies, Ozzie",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.2,660,PA,7.0,109,165
-682928,"Abrams, CJ",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.1,614,PA,5.2,158,161
-545341,"Grichuk, Randal",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.1,471,PA,6.2,81,79
-650489,"Castro, Willi",batter,batter_high_chase,2023 Chase% (Baseball Savant),34.6,409,PA,8.3,195,132
-571448,"Arenado, Nolan",batter,batter_high_chase,2023 Chase% (Baseball Savant),34.1,612,PA,6.7,195,117
-681481,"Carpenter, Kerry",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.6,459,PA,7.0,78,130
-664034,"France, Ty",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.4,665,PA,6.5,189,141
-547180,"Harper, Bryce",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.4,546,PA,14.7,149,126
-682829,"De La Cruz, Elly",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.0,427,PA,8.2,252,229
-500743,"Rojas, Miguel",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.8,423,PA,6.1,107,113
-646240,"Devers, Rafael",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.5,656,PA,9.5,164,260
-665487,"Tatis Jr., Fernando",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.3,635,PA,8.3,140,232
-686668,"Doyle, Brenton",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.2,431,PA,5.1,174,160
-514888,"Altuve, Jose",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.2,410,PA,10.7,185,187
-669923,George Kirby,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),0.9,572,outs,,231,159
-621107,Zach Eflin,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.22,533,outs,,217,85
-657277,Logan Webb,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.29,648,outs,,290,293
-669302,Logan Gilbert,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.7,572,outs,,229,153
-571945,Miles Mikolas,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.74,604,outs,,249,205
-543294,Kyle Hendricks,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.77,411,outs,,179,252
-682243,Bryce Miller,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.78,394,outs,,250,113
-641927,Bailey Ober,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.81,433,outs,,220,164
-554430,Zack Wheeler,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.83,576,outs,,267,205
-657746,Joe Ryan,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.89,485,outs,,178,256
-668678,Zac Gallen,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.01,630,outs,,238,308
-605400,Aaron Nola,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.09,581,outs,,301,163
-607625,Seth Lugo,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.21,439,outs,,276,228
-641154,Pablo López,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.23,582,outs,,254,100
-592791,Jameson Taillon,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.39,463,outs,,226,175
-607536,Kyle Freeland,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.43,467,outs,,159,187
-650644,Aaron Civale,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.43,367,outs,,241,143
-621244,José Berríos,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.47,569,outs,,267,251
-434378,Justin Verlander,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.49,487,outs,,114,214
-519242,Chris Sale,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.54,308,outs,,207,161
-656605,Mitch Keller,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.55,583,outs,,289,232
-656288,Griffin Canning,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.55,381,outs,,214,98
-622491,Luis Castillo,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.56,591,outs,,226,208
-579328,Yusei Kikuchi,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.58,503,outs,,243,266
-678394,Brayan Bello,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.58,471,outs,,216,223
-664285,Framber Valdez,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.59,594,outs,,255,269
-657376,Clarke Schmidt,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.6,477,outs,,132,91
-605135,Chris Bassitt,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.66,600,outs,,275,254
-592332,Kevin Gausman,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.68,555,outs,,213,250
-543243,Sonny Gray,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.69,552,outs,,208,262
-605483,Blake Snell,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.95,540,outs,,146,89
-450203,Charlie Morton,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.57,490,outs,,244,204
-656731,Tylor Megill,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.13,379,outs,,117,99
-656427,Jack Flaherty,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.12,433,outs,,251,251
-542881,Tyler Anderson,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.09,423,outs,,233,211
-656849,David Peterson,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.05,333,outs,,132,238
-656302,Dylan Cease,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.02,531,outs,,272,225
-663623,Jake Irvin,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.02,363,outs,,274,307
-666214,Joey Wentz,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.0,317,outs,,92,144
-668881,Hunter Greene,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.86,336,outs,,201,118
-669022,MacKenzie Gore,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.76,409,outs,,224,216
-621112,Paul Blackburn,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.73,311,outs,,92,82
-592836,Taijuan Walker,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.7,518,outs,,119,175
-571760,Andrew Heaney,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.67,442,outs,,209,184
-672282,Reid Detmers,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.63,446,outs,,123,92
-671096,Andrew Abbott,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.62,328,outs,,186,230
-518876,Merrill Kelly,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.5,533,outs,,105,256
-624133,Ranger Suarez,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.46,375,outs,,225,246
-671106,Logan Allen,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.45,376,outs,,148,240
-671737,Taj Bradley,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.35,314,outs,,175,185
-592866,Trevor Williams,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.3,433,outs,,104,158
-607259,Nick Martinez,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.26,331,outs,,177,229
-693821,Bryce Elder,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.25,524,outs,,83,224
-640455,Sean Manaea,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.21,353,outs,,243,82
-686613,Hunter Brown,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.18,467,outs,,240,267
-601713,Nick Pivetta,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.15,428,outs,,191,234
-527048,Martín Pérez,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.11,425,outs,,197,90
-669203,Corbin Burnes,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.07,581,outs,,236,89
-543135,Nathan Eovaldi,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),2.94,432,outs,,189,167
-642547,Freddy Peralta,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),2.93,497,outs,,237,230
+mlb_id,name,role,group,criterion,score_2023,workload_2023,workload_unit,z_swing_pct_2023,chase_pct_2023,batter_bb_pct_2023,zone_pct_2023,ubb_pct_2023,bb9_2023,borderline_2024,borderline_2025
+682829,"De La Cruz, Elly",batter,batter_low_discipline,2023 Z-Swing% - Chase%,27.5,427,PA,60.5,33.0,8.2,,,,252,229
+514888,"Altuve, Jose",batter,batter_low_discipline,2023 Z-Swing% - Chase%,29.1,410,PA,61.3,32.2,10.7,,,,185,187
+681082,"Stott, Bryson",batter,batter_low_discipline,2023 Z-Swing% - Chase%,29.6,640,PA,59.1,29.5,6.1,,,,211,239
+663538,"Hoerner, Nico",batter,batter_low_discipline,2023 Z-Swing% - Chase%,30.0,688,PA,60.5,30.5,7.1,,,,213,206
+671739,"Harris II, Michael",batter,batter_low_discipline,2023 Z-Swing% - Chase%,30.0,539,PA,68.1,38.1,4.6,,,,109,133
+663647,"Hayes, Ke'Bryan",batter,batter_low_discipline,2023 Z-Swing% - Chase%,30.4,525,PA,61.1,30.7,5.3,,,,100,203
+521692,"Perez, Salvador",batter,batter_low_discipline,2023 Z-Swing% - Chase%,30.5,580,PA,77.5,47.0,3.3,,,,111,102
+672386,"Kirk, Alejandro",batter,batter_low_discipline,2023 Z-Swing% - Chase%,30.7,422,PA,57.4,26.7,10.0,,,,139,168
+665926,"Giménez, Andrés",batter,batter_low_discipline,2023 Z-Swing% - Chase%,31.0,616,PA,71.1,40.1,5.2,,,,173,101
+571448,"Arenado, Nolan",batter,batter_low_discipline,2023 Z-Swing% - Chase%,31.4,612,PA,65.5,34.1,6.7,,,,195,117
+666134,"Jones, Nolan",batter,batter_low_discipline,2023 Z-Swing% - Chase%,31.5,424,PA,57.6,26.1,12.5,,,,142,156
+545341,"Grichuk, Randal",batter,batter_low_discipline,2023 Z-Swing% - Chase%,32.0,471,PA,67.1,35.1,6.2,,,,81,79
+669394,"Burger, Jake",batter,batter_low_discipline,2023 Z-Swing% - Chase%,32.3,540,PA,70.8,38.5,5.9,,,,153,99
+683734,"Vaughn, Andrew",batter,batter_low_discipline,2023 Z-Swing% - Chase%,33.1,615,PA,64.8,31.7,5.9,,,,169,158
+519317,"Stanton, Giancarlo",batter,batter_low_discipline,2023 Z-Swing% - Chase%,33.1,415,PA,60.3,27.2,9.9,,,,141,105
+668227,"Arozarena, Randy",batter,batter_low_discipline,2023 Z-Swing% - Chase%,33.5,654,PA,61.0,27.5,12.2,,,,275,280
+571970,"Muncy, Max",batter,batter_low_discipline,2023 Z-Swing% - Chase%,33.7,579,PA,57.3,23.6,14.7,,,,117,155
+592206,"Castellanos, Nick",batter,batter_low_discipline,2023 Z-Swing% - Chase%,33.8,671,PA,74.7,40.9,5.4,,,,134,119
+593428,"Bogaerts, Xander",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.0,665,PA,59.2,25.2,8.4,,,,152,195
+527038,"Flores, Wilmer",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.2,454,PA,62.6,28.4,9.0,,,,85,173
+656941,"Schwarber, Kyle",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.3,720,PA,55.9,21.6,17.5,,,,266,271
+624413,"Alonso, Pete",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.3,658,PA,61.8,27.5,9.9,,,,265,217
+670770,"Friedl, TJ",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.4,556,PA,59.1,24.7,8.5,,,,111,260
+677594,"Rodríguez, Julio",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.5,714,PA,72.0,37.5,6.6,,,,135,164
+650489,"Castro, Willi",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.5,409,PA,69.1,34.6,8.3,,,,195,132
+673490,"Kim, Ha-Seong",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.6,626,PA,55.1,20.5,12.0,,,,247,90
+663624,"Mountcastle, Ryan",batter,batter_low_discipline,2023 Z-Swing% - Chase%,34.9,470,PA,73.7,38.8,7.9,,,,111,99
+500743,"Rojas, Miguel",batter,batter_low_discipline,2023 Z-Swing% - Chase%,35.0,423,PA,67.8,32.8,6.1,,,,107,113
+621043,"Correa, Carlos",batter,batter_low_discipline,2023 Z-Swing% - Chase%,35.2,580,PA,62.0,26.8,10.2,,,,114,190
+502671,"Goldschmidt, Paul",batter,batter_low_discipline,2023 Z-Swing% - Chase%,35.3,687,PA,61.9,26.6,12.7,,,,214,172
+608369,"Seager, Corey",batter,batter_high_discipline,2023 Z-Swing% - Chase%,55.4,536,PA,83.6,28.2,9.1,,,,145,145
+543760,"Semien, Marcus",batter,batter_high_discipline,2023 Z-Swing% - Chase%,51.3,753,PA,72.9,21.6,9.6,,,,198,170
+543807,"Springer, George",batter,batter_high_discipline,2023 Z-Swing% - Chase%,50.4,683,PA,73.4,23.0,8.8,,,,201,203
+663656,"Tucker, Kyle",batter,batter_high_discipline,2023 Z-Swing% - Chase%,50.3,674,PA,71.9,21.6,11.9,,,,127,213
+518692,"Freeman, Freddie",batter,batter_high_discipline,2023 Z-Swing% - Chase%,49.4,730,PA,76.2,26.8,9.9,,,,194,161
+660670,"Acuña Jr., Ronald",batter,batter_high_discipline,2023 Z-Swing% - Chase%,48.1,735,PA,70.8,22.7,10.9,,,,91,179
+621020,"Swanson, Dansby",batter,batter_high_discipline,2023 Z-Swing% - Chase%,47.8,638,PA,71.4,23.6,10.3,,,,221,190
+656305,"Chapman, Matt",batter,batter_high_discipline,2023 Z-Swing% - Chase%,47.7,581,PA,66.6,18.9,10.7,,,,246,227
+592450,"Judge, Aaron",batter,batter_high_discipline,2023 Z-Swing% - Chase%,47.6,458,PA,67.0,19.4,19.2,,,,271,238
+666397,"Julien, Edouard",batter,batter_high_discipline,2023 Z-Swing% - Chase%,47.2,408,PA,61.4,14.2,15.7,,,,125,91
+668804,"Reynolds, Bryan",batter,batter_high_discipline,2023 Z-Swing% - Chase%,47.1,640,PA,73.0,25.9,8.3,,,,206,236
+669221,"Murphy, Sean",batter,batter_high_discipline,2023 Z-Swing% - Chase%,46.7,438,PA,69.6,22.9,11.2,,,,102,113
+663993,"Lowe, Nathaniel",batter,batter_high_discipline,2023 Z-Swing% - Chase%,46.5,724,PA,67.3,20.8,12.8,,,,203,224
+665487,"Tatis Jr., Fernando",batter,batter_high_discipline,2023 Z-Swing% - Chase%,46.5,635,PA,78.8,32.3,8.3,,,,140,232
+643446,"McNeil, Jeff",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.9,648,PA,75.9,30.0,6.0,,,,122,120
+650490,"Díaz, Yandy",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.8,600,PA,65.5,19.7,10.8,,,,252,221
+457705,"McCutchen, Andrew",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.8,473,PA,64.5,18.7,15.9,,,,233,214
+643565,"Tauchman, Mike",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.7,401,PA,64.5,18.8,14.0,,,,172,157
+596146,"Kepler, Max",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.6,491,PA,70.4,24.8,9.2,,,,125,142
+621566,"Olson, Matt",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.5,720,PA,71.6,26.1,14.4,,,,244,279
+665489,"Guerrero Jr., Vladimir",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.4,682,PA,74.2,28.8,9.8,,,,204,228
+664040,"Lowe, Brandon",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.4,436,PA,75.4,30.0,11.5,,,,93,139
+572233,"Walker, Christian",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.3,661,PA,71.4,26.1,9.4,,,,203,198
+669357,"Gorman, Nolan",batter,batter_high_discipline,2023 Z-Swing% - Chase%,45.1,464,PA,72.8,27.7,11.4,,,,114,169
+624424,"Conforto, Michael",batter,batter_high_discipline,2023 Z-Swing% - Chase%,44.8,470,PA,69.1,24.3,11.3,,,,184,182
+646240,"Devers, Rafael",batter,batter_high_discipline,2023 Z-Swing% - Chase%,44.7,656,PA,77.2,32.5,9.5,,,,164,260
+547180,"Harper, Bryce",batter,batter_high_discipline,2023 Z-Swing% - Chase%,44.5,546,PA,77.9,33.4,14.7,,,,149,126
+656775,"Mullins, Cedric",batter,batter_high_discipline,2023 Z-Swing% - Chase%,44.2,455,PA,70.9,26.7,9.5,,,,158,196
+679529,"Torkelson, Spencer",batter,batter_high_discipline,2023 Z-Swing% - Chase%,44.1,684,PA,67.7,23.6,9.8,,,,136,236
+467793,"Santana, Carlos",batter,batter_high_discipline,2023 Z-Swing% - Chase%,44.1,619,PA,68.2,24.1,10.5,,,,242,182
+605483,Blake Snell,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",1.282051,540,outs,,,,39.7,13.342318059299192,4.95,146,89
+450203,Charlie Morton,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",4.487179,490,outs,,,,45.1,11.344537815126051,4.57,244,204
+656849,David Peterson,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",5.128205,333,outs,,,,44.1,10.16260162601626,4.05,132,238
+656302,Dylan Cease,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",8.333333,531,outs,,,,44.8,9.73111395646607,4.02,272,225
+621112,Paul Blackburn,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",11.538462,311,outs,,,,43.4,9.071274298056155,3.73,92,82
+656427,Jack Flaherty,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",12.179487,433,outs,,,,46.2,9.876543209876543,4.12,251,251
+518876,Merrill Kelly,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",12.820513,533,outs,,,,45.4,9.556786703601109,3.5,105,256
+592836,Taijuan Walker,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",13.782051,518,outs,,,,45.9,9.562841530054644,3.7,119,175
+542881,Tyler Anderson,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",17.948718,423,outs,,,,47.5,10.031847133757962,4.09,233,211
+693821,Bryce Elder,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",18.910256,524,outs,,,,45.9,8.60655737704918,3.25,83,224
+669203,Corbin Burnes,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",19.871795,581,outs,,,,45.5,8.418367346938776,3.07,236,89
+571760,Andrew Heaney,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",20.192308,442,outs,,,,46.8,9.360374414976599,3.67,209,184
+656731,Tylor Megill,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",20.833333,379,outs,,,,48.5,10.229276895943563,4.13,117,99
+607259,Nick Martinez,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",20.833333,331,outs,,,,46.1,8.478260869565217,3.26,177,229
+669022,MacKenzie Gore,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",21.153846,409,outs,,,,47.9,9.793814432989691,3.76,224,216
+668881,Hunter Greene,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",23.397436,336,outs,,,,48.3,9.63855421686747,3.86,201,118
+624133,Ranger Suarez,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",24.358974,375,outs,,,,47.3,8.88888888888889,3.46,225,246
+543135,Nathan Eovaldi,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",25.961538,432,outs,,,,46.3,8.145580589254767,2.94,189,167
+592866,Trevor Williams,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",27.884615,433,outs,,,,46.3,7.90273556231003,3.3,104,158
+527048,Martín Pérez,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",28.205128,425,outs,,,,46.7,7.907742998352553,3.11,197,90
+671096,Andrew Abbott,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",30.128205,328,outs,,,,49.2,9.586056644880175,3.62,186,230
+671106,Logan Allen,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",30.448718,376,outs,,,,48.5,8.938547486033519,3.45,148,240
+642547,Freddy Peralta,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",31.089744,497,outs,,,,47.4,7.9411764705882355,2.93,237,230
+681857,Reese Olson,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",31.410256,311,outs,,,,47.2,7.819905213270142,2.86,131,102
+601713,Nick Pivetta,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",36.217949,428,outs,,,,48.7,8.361774744027304,3.15,191,234
+663623,Jake Irvin,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",38.782051,363,outs,,,,50.8,10.18867924528302,4.02,274,307
+592332,Kevin Gausman,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",39.423077,555,outs,,,,46.8,7.208387942332896,2.68,213,250
+666200,Jesús Luzardo,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",39.423077,536,outs,,,,47.4,7.297297297297297,2.77,97,252
+666214,Joey Wentz,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",41.346154,317,outs,,,,50.4,9.552845528455284,4.0,92,144
+650633,Michael King,pitcher,pitcher_low_control,"2023 mean percentile: Zone%, lower uBB%",43.269231,314,outs,,,,47.7,7.209302325581396,2.75,274,104
+669923,George Kirby,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",100.0,572,outs,,,,56.7,2.380952380952381,0.9,231,159
+571945,Miles Mikolas,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",97.435897,604,outs,,,,54.9,4.534883720930233,1.74,249,205
+682243,Bryce Miller,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",93.910256,394,outs,,,,53.7,4.8417132216014895,1.78,250,113
+669302,Logan Gilbert,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",93.589744,572,outs,,,,53.5,4.551365409622887,1.7,229,153
+621107,Zach Eflin,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",91.666667,533,outs,,,,52.0,3.2763532763532766,1.22,217,85
+657746,Joe Ryan,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",91.025641,485,outs,,,,53.6,5.059523809523809,1.89,178,256
+607625,Seth Lugo,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",85.25641,439,outs,,,,52.2,5.960264900662252,2.21,276,228
+656605,Mitch Keller,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",84.935897,583,outs,,,,53.7,6.666666666666667,2.55,289,232
+656288,Griffin Canning,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",80.769231,381,outs,,,,51.8,6.542056074766355,2.55,214,98
+607536,Kyle Freeland,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",80.448718,467,outs,,,,51.3,6.203840472673559,2.43,159,187
+592791,Jameson Taillon,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",79.807692,463,outs,,,,51.3,6.259541984732825,2.39,226,175
+605135,Chris Bassitt,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",78.525641,600,outs,,,,52.6,6.91747572815534,2.66,275,254
+596295,Austin Gomber,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",78.205128,417,outs,,,,53.2,6.976744186046512,2.78,255,89
+657277,Logan Webb,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",75.961538,648,outs,,,,49.7,3.6470588235294117,1.29,290,293
+657376,Clarke Schmidt,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",74.038462,477,outs,,,,50.8,6.628242074927954,2.6,132,91
+669194,Ryne Nelson,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",73.717949,432,outs,,,,54.3,7.431340872374798,2.88,199,197
+579328,Yusei Kikuchi,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",72.115385,503,outs,,,,50.9,6.857142857142857,2.58,243,266
+676664,JP Sears,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",71.794872,517,outs,,,,51.1,6.957708049113234,2.77,259,193
+554430,Zack Wheeler,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",71.153846,576,outs,,,,49.5,4.955527318932655,1.83,267,205
+434378,Justin Verlander,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",71.153846,487,outs,,,,50.6,6.726457399103139,2.49,114,214
+650644,Aaron Civale,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",69.871795,367,outs,,,,50.1,6.5476190476190474,2.43,241,143
+641154,Pablo López,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",69.551282,582,outs,,,,49.7,5.875,2.23,254,100
+641927,Bailey Ober,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",67.948718,433,outs,,,,49.2,5.025996533795494,1.81,220,164
+663903,Brady Singer,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",65.384615,479,outs,,,,50.5,6.98005698005698,2.76,228,279
+506433,Yu Darvish,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",64.74359,409,outs,,,,51.6,7.491289198606272,2.84,91,102
+605400,Aaron Nola,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",64.423077,581,outs,,,,48.9,5.674653215636822,2.09,301,163
+596133,Luke Weaver,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",64.102564,371,outs,,,,50.6,7.104795737122558,2.91,96,92
+668678,Zac Gallen,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",63.782051,630,outs,,,,48.7,5.555555555555555,2.01,238,308
+664285,Framber Valdez,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",63.141026,594,outs,,,,50.4,7.054455445544554,2.59,255,269
+607192,Tyler Glasnow,pitcher,pitcher_high_control,"2023 mean percentile: Zone%, lower uBB%",62.820513,360,outs,,,,51.4,7.628865979381444,2.78,146,137
