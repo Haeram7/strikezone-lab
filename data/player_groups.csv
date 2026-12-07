@@ -1,0 +1,121 @@
+mlb_id,name,role,group,criterion,value_2023,workload_2023,workload_unit,batter_bb_pct_2023,borderline_2024,borderline_2025
+666397,"Julien, Edouard",batter,batter_low_chase,2023 Chase% (Baseball Savant),14.2,408,PA,15.7,125,91
+605141,"Betts, Mookie",batter,batter_low_chase,2023 Chase% (Baseball Savant),16.6,693,PA,13.9,220,263
+665742,"Soto, Juan",batter,batter_low_chase,2023 Chase% (Baseball Savant),16.7,708,PA,18.6,276,329
+663457,"Nootbaar, Lars",batter,batter_low_chase,2023 Chase% (Baseball Savant),17.2,503,PA,14.3,182,242
+672695,"Perdomo, Geraldo",batter,batter_low_chase,2023 Chase% (Baseball Savant),17.2,495,PA,12.9,171,309
+664774,"Wade Jr., LaMonte",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.0,519,PA,14.6,171,122
+669261,"Suwinski, Jack",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.2,534,PA,14.0,114,99
+608324,"Bregman, Alex",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.6,724,PA,12.7,220,199
+641487,"Crawford, J.P.",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.6,638,PA,14.7,211,277
+457705,"McCutchen, Andrew",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.7,473,PA,15.9,233,214
+643565,"Tauchman, Mike",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.8,401,PA,14.0,172,157
+656305,"Chapman, Matt",batter,batter_low_chase,2023 Chase% (Baseball Savant),18.9,581,PA,10.7,246,227
+592450,"Judge, Aaron",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.4,458,PA,19.2,271,238
+663697,"India, Jonathan",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.6,529,PA,9.8,284,255
+650490,"Díaz, Yandy",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.7,600,PA,10.8,252,221
+673548,"Suzuki, Seiya",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.8,583,PA,10.1,263,270
+607043,"Nimmo, Brandon",batter,batter_low_chase,2023 Chase% (Baseball Savant),19.9,682,PA,10.9,254,235
+673490,"Kim, Ha-Seong",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.5,626,PA,12.0,247,90
+672580,"Garcia, Maikel",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.5,515,PA,7.4,207,257
+502054,"Pham, Tommy",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.6,481,PA,9.8,175,189
+663993,"Lowe, Nathaniel",batter,batter_low_chase,2023 Chase% (Baseball Savant),20.8,724,PA,12.8,203,224
+680757,"Kwan, Steven",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.2,718,PA,9.7,252,262
+543760,"Semien, Marcus",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.6,753,PA,9.6,198,170
+656941,"Schwarber, Kyle",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.6,720,PA,17.5,266,271
+663656,"Tucker, Kyle",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.6,674,PA,11.9,127,213
+663757,"Grisham, Trent",batter,batter_low_chase,2023 Chase% (Baseball Savant),21.7,555,PA,13.5,113,270
+657077,"Verdugo, Alex",batter,batter_low_chase,2023 Chase% (Baseball Savant),22.2,602,PA,7.5,209,85
+660670,"Acuña Jr., Ronald",batter,batter_low_chase,2023 Chase% (Baseball Savant),22.7,735,PA,10.9,91,179
+669221,"Murphy, Sean",batter,batter_low_chase,2023 Chase% (Baseball Savant),22.9,438,PA,11.2,102,113
+664023,"Happ, Ian",batter,batter_low_chase,2023 Chase% (Baseball Savant),23.0,691,PA,14.3,258,270
+521692,"Perez, Salvador",batter,batter_high_chase,2023 Chase% (Baseball Savant),47.0,580,PA,3.3,111,102
+678662,"Tovar, Ezequiel",batter,batter_high_chase,2023 Chase% (Baseball Savant),42.1,615,PA,4.1,115,78
+592206,"Castellanos, Nick",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.9,671,PA,5.4,134,119
+643289,"Dubón, Mauricio",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.8,492,PA,3.9,84,87
+673357,"Robert Jr., Luis",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.5,595,PA,5.0,103,115
+665926,"Giménez, Andrés",batter,batter_high_chase,2023 Chase% (Baseball Savant),40.1,616,PA,5.2,173,101
+647304,"Naylor, Josh",batter,batter_high_chase,2023 Chase% (Baseball Savant),39.6,495,PA,6.7,180,129
+663624,"Mountcastle, Ryan",batter,batter_high_chase,2023 Chase% (Baseball Savant),38.8,470,PA,7.9,111,99
+669394,"Burger, Jake",batter,batter_high_chase,2023 Chase% (Baseball Savant),38.5,540,PA,5.9,153,99
+671739,"Harris II, Michael",batter,batter_high_chase,2023 Chase% (Baseball Savant),38.1,539,PA,4.6,109,133
+677594,"Rodríguez, Julio",batter,batter_high_chase,2023 Chase% (Baseball Savant),37.5,714,PA,6.6,135,164
+666182,"Bichette, Bo",batter,batter_high_chase,2023 Chase% (Baseball Savant),36.7,601,PA,4.5,85,173
+665161,"Peña, Jeremy",batter,batter_high_chase,2023 Chase% (Baseball Savant),36.0,634,PA,6.8,156,143
+666139,"Lowe, Josh",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.7,501,PA,6.2,128,143
+607208,"Turner, Trea",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.2,691,PA,6.5,135,194
+606192,"Hernández, Teoscar",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.2,678,PA,5.6,180,161
+645277,"Albies, Ozzie",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.2,660,PA,7.0,109,165
+682928,"Abrams, CJ",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.1,614,PA,5.2,158,161
+545341,"Grichuk, Randal",batter,batter_high_chase,2023 Chase% (Baseball Savant),35.1,471,PA,6.2,81,79
+650489,"Castro, Willi",batter,batter_high_chase,2023 Chase% (Baseball Savant),34.6,409,PA,8.3,195,132
+571448,"Arenado, Nolan",batter,batter_high_chase,2023 Chase% (Baseball Savant),34.1,612,PA,6.7,195,117
+681481,"Carpenter, Kerry",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.6,459,PA,7.0,78,130
+664034,"France, Ty",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.4,665,PA,6.5,189,141
+547180,"Harper, Bryce",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.4,546,PA,14.7,149,126
+682829,"De La Cruz, Elly",batter,batter_high_chase,2023 Chase% (Baseball Savant),33.0,427,PA,8.2,252,229
+500743,"Rojas, Miguel",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.8,423,PA,6.1,107,113
+646240,"Devers, Rafael",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.5,656,PA,9.5,164,260
+665487,"Tatis Jr., Fernando",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.3,635,PA,8.3,140,232
+686668,"Doyle, Brenton",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.2,431,PA,5.1,174,160
+514888,"Altuve, Jose",batter,batter_high_chase,2023 Chase% (Baseball Savant),32.2,410,PA,10.7,185,187
+669923,George Kirby,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),0.9,572,outs,,231,159
+621107,Zach Eflin,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.22,533,outs,,217,85
+657277,Logan Webb,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.29,648,outs,,290,293
+669302,Logan Gilbert,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.7,572,outs,,229,153
+571945,Miles Mikolas,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.74,604,outs,,249,205
+543294,Kyle Hendricks,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.77,411,outs,,179,252
+682243,Bryce Miller,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.78,394,outs,,250,113
+641927,Bailey Ober,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.81,433,outs,,220,164
+554430,Zack Wheeler,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.83,576,outs,,267,205
+657746,Joe Ryan,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),1.89,485,outs,,178,256
+668678,Zac Gallen,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.01,630,outs,,238,308
+605400,Aaron Nola,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.09,581,outs,,301,163
+607625,Seth Lugo,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.21,439,outs,,276,228
+641154,Pablo López,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.23,582,outs,,254,100
+592791,Jameson Taillon,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.39,463,outs,,226,175
+607536,Kyle Freeland,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.43,467,outs,,159,187
+650644,Aaron Civale,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.43,367,outs,,241,143
+621244,José Berríos,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.47,569,outs,,267,251
+434378,Justin Verlander,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.49,487,outs,,114,214
+519242,Chris Sale,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.54,308,outs,,207,161
+656605,Mitch Keller,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.55,583,outs,,289,232
+656288,Griffin Canning,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.55,381,outs,,214,98
+622491,Luis Castillo,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.56,591,outs,,226,208
+579328,Yusei Kikuchi,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.58,503,outs,,243,266
+678394,Brayan Bello,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.58,471,outs,,216,223
+664285,Framber Valdez,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.59,594,outs,,255,269
+657376,Clarke Schmidt,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.6,477,outs,,132,91
+605135,Chris Bassitt,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.66,600,outs,,275,254
+592332,Kevin Gausman,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.68,555,outs,,213,250
+543243,Sonny Gray,pitcher,pitcher_low_bb9,2023 BB/9 (MLB),2.69,552,outs,,208,262
+605483,Blake Snell,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.95,540,outs,,146,89
+450203,Charlie Morton,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.57,490,outs,,244,204
+656731,Tylor Megill,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.13,379,outs,,117,99
+656427,Jack Flaherty,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.12,433,outs,,251,251
+542881,Tyler Anderson,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.09,423,outs,,233,211
+656849,David Peterson,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.05,333,outs,,132,238
+656302,Dylan Cease,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.02,531,outs,,272,225
+663623,Jake Irvin,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.02,363,outs,,274,307
+666214,Joey Wentz,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),4.0,317,outs,,92,144
+668881,Hunter Greene,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.86,336,outs,,201,118
+669022,MacKenzie Gore,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.76,409,outs,,224,216
+621112,Paul Blackburn,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.73,311,outs,,92,82
+592836,Taijuan Walker,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.7,518,outs,,119,175
+571760,Andrew Heaney,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.67,442,outs,,209,184
+672282,Reid Detmers,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.63,446,outs,,123,92
+671096,Andrew Abbott,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.62,328,outs,,186,230
+518876,Merrill Kelly,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.5,533,outs,,105,256
+624133,Ranger Suarez,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.46,375,outs,,225,246
+671106,Logan Allen,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.45,376,outs,,148,240
+671737,Taj Bradley,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.35,314,outs,,175,185
+592866,Trevor Williams,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.3,433,outs,,104,158
+607259,Nick Martinez,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.26,331,outs,,177,229
+693821,Bryce Elder,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.25,524,outs,,83,224
+640455,Sean Manaea,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.21,353,outs,,243,82
+686613,Hunter Brown,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.18,467,outs,,240,267
+601713,Nick Pivetta,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.15,428,outs,,191,234
+527048,Martín Pérez,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.11,425,outs,,197,90
+669203,Corbin Burnes,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),3.07,581,outs,,236,89
+543135,Nathan Eovaldi,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),2.94,432,outs,,189,167
+642547,Freddy Peralta,pitcher,pitcher_high_bb9,2023 BB/9 (MLB),2.93,497,outs,,237,230
