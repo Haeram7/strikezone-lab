@@ -7808,6 +7808,7 @@ a.anchor-link {
 <blockquote>
 <p><strong>같은 위치로 들어온 공이라도 경기 상황이나 선수에 따라 스트라이크 확률이 달라질까?</strong></p>
 </blockquote>
+<p>이 질문은 데이터 분석 관점에서도 까다롭다. 3-0과 0-2에서 경계 공의 스트라이크 비율을 그대로 비교하면 37.6%p 차이가 난다. 하지만 투수는 3-0에서 존 안쪽 가장자리로, 0-2에서는 존 바깥쪽으로 던지므로 이 차이에는 심판의 판정과 투구 위치의 차이가 함께 섞여 있다. 실험을 할 수 없는 관찰 데이터에서 흔히 생기는 <a href="https://en.wikipedia.org/wiki/Confounding">교란 변수</a> 문제다. 이 튜토리얼에서는 먼저 공의 위치만으로 판정 확률을 예측하는 모델을 만들고, 그 확률을 기준선으로 삼아 위치를 맞춘 뒤 남는 차이를 검정한다. 위치를 맞추면 차이는 30.2%p로 줄어들지만 여전히 크다. 데이터 수집과 정제, 탐색적 분석, 머신러닝 모델, 가설 검정이 하나의 질문에 답하기 위해 차례로 쓰이는 과정을 따라가 본다.</p>
 <p><strong>핵심 결과 요약</strong></p>
 <ul>
 <li><strong>볼카운트의 영향이 가장 크다.</strong> 공의 위치를 통제해도 3-0과 0-2 상황에서 경계선 공의 스트라이크 확률은 30%p 넘게 차이 난다.</li>
@@ -7834,39 +7835,39 @@ a.anchor-link {
 </thead>
 <tbody>
 <tr>
-<td>1. 데이터 준비</td>
+<td><a href="#1.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%80%EB%B9%84">1. 데이터 준비</a></td>
 <td>어떤 데이터를 수집했고, 어떤 투구를 분석 대상으로 남겼나?</td>
 </tr>
 <tr>
-<td>2. 실제 스트라이크 존 들여다보기</td>
+<td><a href="#2.-%EC%8B%A4%EC%A0%9C-%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%81%AC-%EC%A1%B4-%EB%93%A4%EC%97%AC%EB%8B%A4%EB%B3%B4%EA%B8%B0">2. 실제 스트라이크 존 들여다보기</a></td>
 <td>심판이 실제로 판정한 존은 규정집의 존과 같을까?</td>
 </tr>
 <tr>
-<td>3. 위치만으로 판정 예측하기</td>
+<td><a href="#3.-%EC%9C%84%EC%B9%98%EB%A7%8C%EC%9C%BC%EB%A1%9C-%ED%8C%90%EC%A0%95-%EC%98%88%EC%B8%A1%ED%95%98%EA%B8%B0:-%EA%B8%B0%EC%A4%80-%EB%AA%A8%EB%8D%B8">3. 위치만으로 판정 예측하기</a></td>
 <td>공의 위치만 알면 판정을 얼마나 정확히 맞힐 수 있을까?</td>
 </tr>
 <tr>
-<td>4. 위치 외에 무엇이 판정을 흔들까</td>
+<td><a href="#4.-%EC%9C%84%EC%B9%98-%EC%99%B8%EC%97%90-%EB%AC%B4%EC%97%87%EC%9D%B4-%ED%8C%90%EC%A0%95%EC%9D%84-%ED%9D%94%EB%93%A4%EA%B9%8C:-%EA%B0%80%EC%84%A4%EA%B3%BC-%EB%B9%84%EA%B5%90-%EB%B0%A9%EB%B2%95">4. 위치 외에 무엇이 판정을 흔들까</a></td>
 <td>무엇을 어떤 방법으로 비교할까?</td>
 </tr>
 <tr>
-<td>5. 경기 상황 (H1–H4)</td>
+<td><a href="#5.-%EA%B2%BD%EA%B8%B0-%EC%83%81%ED%99%A9%EC%97%90-%EB%94%B0%EB%9D%BC-%ED%8C%90%EC%A0%95%EC%9D%B4-%EB%8B%AC%EB%9D%BC%EC%A7%88%EA%B9%8C?-(H1%E2%80%93H4)">5. 경기 상황 (H1–H4)</a></td>
 <td>볼카운트, 주자, 접전, 홈·원정에 따라 판정이 달라질까?</td>
 </tr>
 <tr>
-<td>6. 선수 특성 (H5–H6)</td>
+<td><a href="#6.-%EC%84%A0%EC%88%98%EC%97%90-%EB%94%B0%EB%9D%BC-%ED%8C%90%EC%A0%95%EC%9D%B4-%EB%8B%AC%EB%9D%BC%EC%A7%88%EA%B9%8C?-(H5%E2%80%93H6)">6. 선수 특성 (H5–H6)</a></td>
 <td>제구가 좋은 투수, 공을 잘 고르는 타자는 판정을 다르게 받을까?</td>
 </tr>
 <tr>
-<td>7. 상황과 선수를 한 모델에</td>
+<td><a href="#7.-%EC%83%81%ED%99%A9%EA%B3%BC-%EC%84%A0%EC%88%98%EB%A5%BC-%ED%95%9C-%EB%AA%A8%EB%8D%B8%EC%97%90-%EB%84%A3%EC%9C%BC%EB%A9%B4">7. 상황과 선수를 한 모델에</a></td>
 <td>둘을 함께 알면 판정을 얼마나 더 잘 맞힐까?</td>
 </tr>
 <tr>
-<td>8. 여섯 가지 가설 한눈에 보기</td>
+<td><a href="#8.-%EC%97%AC%EC%84%AF-%EA%B0%80%EC%A7%80-%EA%B0%80%EC%84%A4-%ED%95%9C%EB%88%88%EC%97%90-%EB%B3%B4%EA%B8%B0">8. 여섯 가지 가설 한눈에 보기</a></td>
 <td>선행 연구와 비교하면 어떤가?</td>
 </tr>
 <tr>
-<td>9. 결론과 한계</td>
+<td><a href="#9.-%EA%B2%B0%EB%A1%A0%EA%B3%BC-%ED%95%9C%EA%B3%84">9. 결론과 한계</a></td>
 <td>무엇을 말할 수 있고, 무엇은 말할 수 없을까?</td>
 </tr>
 </tbody>
@@ -7881,7 +7882,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="%EC%8B%A4%ED%96%89-%EC%A4%80%EB%B9%84">실행 준비<a class="anchor-link" href="#%EC%8B%A4%ED%96%89-%EC%A4%80%EB%B9%84">¶</a></h2><p>저장소를 내려받고 <code>requirements.txt</code>의 패키지를 설치한 뒤, 이 노트북을 위에서부터 차례대로 실행한다. 기본 설정에서는 저장소에 미리 포함된 정제 데이터(<code>data/clean.parquet</code>)와 선수 명단(<code>data/player_groups.csv</code>)을 불러오므로 인터넷 연결 없이도 몇 분 안에 실행이 끝난다. 원본 데이터부터 직접 다시 수집하고 싶을 때만 아래 <code>COLLECT_RAW</code>와 <code>REBUILD_GROUPS</code>를 <code>True</code>로 바꾼다.</p>
+<h2 id="%EC%8B%A4%ED%96%89-%EC%A4%80%EB%B9%84">실행 준비<a class="anchor-link" href="#%EC%8B%A4%ED%96%89-%EC%A4%80%EB%B9%84">¶</a></h2><p><a href="https://github.com/Haeram7/strikezone-lab">GitHub 저장소</a>를 내려받고 <code>requirements.txt</code>의 패키지를 설치한 뒤, 이 노트북을 위에서부터 차례대로 실행한다. 기본 설정에서는 저장소에 미리 포함된 정제 데이터(<code>data/clean.parquet</code>)와 선수 명단(<code>data/player_groups.csv</code>)을 불러오므로 인터넷 연결 없이도 몇 분 안에 실행이 끝난다. 원본 데이터부터 직접 다시 수집하고 싶을 때만 아래 <code>COLLECT_RAW</code>와 <code>REBUILD_GROUPS</code>를 <code>True</code>로 바꾼다.</p>
 <p>분석 전반에 걸쳐 공통으로 쓰는 설정값만 여기에 모았다. 특정 절에서만 쓰는 변수는 해당 부분에서 처음 등장할 때 설명과 함께 정의한다.</p>
 </div>
 </div>
